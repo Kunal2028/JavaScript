@@ -29,3 +29,4 @@ console.log(myArr);
 const all = myArr.concat(myArr1)
 console.log(myArr);
 console.log(all);
+
